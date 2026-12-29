@@ -5,6 +5,7 @@ import Home from "./components/Home";
 import Programs from "./components/Programs";  // Fixed import
 import { ThemeProvider } from './context/ThemeContext';
 import AboutMe from './components/AboutMe';
+import Test from "./components/Test";
 
 const App = () => {
   return (
@@ -14,6 +15,7 @@ const App = () => {
           <Route path="/" element={<Home />} />
           <Route path="/programs" element={<Programs />} />
           <Route path="/about" element={<AboutMe />} />
+          <Route path="/test" element={<Test />} />
         </Routes>
       </Layout>
     </ThemeProvider>
